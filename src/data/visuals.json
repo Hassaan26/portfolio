@@ -1,5 +1,27 @@
 [
   {
+    "id": 9,
+    "theme": "spark-etl",
+    "pillar": "experience",
+    "topic": "Spark Partitioning & Data Skew",
+    "title": "Tackle Spark Data Skew",
+    "subtitle": "Uneven data distribution slows Spark ETL and wastes resources.",
+    "takeaway": "Fix data skew by repartitioning with a salt or composite key.",
+    "image": "/visuals/2026-11-24-spark-partitioning-data-skew.png",
+    "date": "2026-11-24",
+    "layout": "big-idea",
+    "look": "midnight",
+    "postStyle": "from-my-work",
+    "post": {
+      "text": "When building large-scale Spark ETL pipelines on AWS, a single task running forever usually signals data skew. This happens when too much data for a particular key lands on one executor, leaving other resources underutilized. My first step is always to check the Spark UI for shuffle read sizes per partition. Identifying the skewed key is critical. To address it, consider repartitioning with a compound key or salting the problematic key before a wide transformation. This balances the load across your cluster. What strategies have you found most effective for mitigating data skew?",
+      "hashtags": [
+        "#ApacheSpark",
+        "#ETL",
+        "#DataEngineering"
+      ]
+    }
+  },
+  {
     "id": 8,
     "theme": "architecture-decisions",
     "pillar": "architecture",
