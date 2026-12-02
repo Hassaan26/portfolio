@@ -1,5 +1,23 @@
 [
   {
+    "id": 10,
+    "theme": "databases-at-scale",
+    "pillar": "architecture",
+    "topic": "Offset vs Keyset Pagination",
+    "title": "Pagination at Scale",
+    "subtitle": "Why offset pagination crawls on large tables and how keyset pagination fixes it.",
+    "takeaway": "Use keyset pagination for large tables to avoid scanning skipped rows.",
+    "image": "/visuals/2026-12-02-offset-vs-keyset-pagination.png",
+    "date": "2026-12-02",
+    "layout": "steps",
+    "look": "chalk",
+    "postStyle": "quick-take",
+    "post": {
+      "text": "Most teams build pagination using offset and limit because it is easy to write. As tables grow to millions of rows, database queries slow down because the database must still read and discard every skipped row. Keyset pagination uses the last seen row value to jump straight to the next batch. It requires an indexed column and careful handling of sort orders, but it keeps query times constant no matter how deep you go.",
+      "hashtags": []
+    }
+  },
+  {
     "id": 9,
     "theme": "spark-etl",
     "pillar": "experience",
