@@ -1,5 +1,27 @@
 [
   {
+    "id": 11,
+    "theme": "ai-architecture",
+    "pillar": "architecture",
+    "topic": "LLM Gateway",
+    "title": "LLM Gateway Pattern",
+    "subtitle": "Route, rate-limit, and failover across multiple model providers.",
+    "takeaway": "Centralize model routing so your backend code stays decoupled from provider outages.",
+    "image": "/visuals/2026-12-08-llm-gateway.png",
+    "date": "2026-12-08",
+    "layout": "architecture",
+    "look": "terminal",
+    "postStyle": "rule-of-thumb",
+    "post": {
+      "text": "Route your AI traffic through an API gateway before hitting external model providers to handle retries and cost tracking cleanly. Rules break when your latency budget is so tight that adding a single network hop causes timeouts.",
+      "hashtags": [
+        "#LLM",
+        "#FastAPI",
+        "#SystemDesign"
+      ]
+    }
+  },
+  {
     "id": 10,
     "theme": "databases-at-scale",
     "pillar": "architecture",
