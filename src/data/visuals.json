@@ -1,5 +1,25 @@
 [
   {
+    "id": 12,
+    "theme": "data-integrity",
+    "pillar": "experience",
+    "topic": "Idempotent Upserts",
+    "title": "Idempotent MongoDB Upserts",
+    "subtitle": "Handling retries and duplicate pipeline runs without creating duplicate records.",
+    "takeaway": "Always use a natural unique key for upserts so retries overwrite instead of duplicating.",
+    "image": "/visuals/2026-12-16-idempotent-upserts.png",
+    "date": "2026-12-16",
+    "layout": "timeline",
+    "look": "chalk",
+    "postStyle": "from-my-work",
+    "post": {
+      "text": "When loading healthcare and logistics data into MongoDB from batch pipelines, network drops and retries can cause the same batch to run twice. If you insert blindly, you get duplicate records that ruin downstream reports.\n\nI treat every load as an upsert using a deterministic natural key derived from the source record. If the pipeline retries, it updates the existing document instead of appending a new one. This keeps data accurate without needing complex locking.",
+      "hashtags": [
+        "#MongoDB"
+      ]
+    }
+  },
+  {
     "id": 11,
     "theme": "ai-architecture",
     "pillar": "architecture",
