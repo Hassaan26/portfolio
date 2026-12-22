@@ -1,5 +1,26 @@
 [
   {
+    "id": 13,
+    "theme": "api-performance",
+    "pillar": "architecture",
+    "topic": "HTTP Caching",
+    "title": "API Caching Pitfalls",
+    "subtitle": "Most teams break API caching by missing conditional requests and stale headers.",
+    "takeaway": "Cache aggressively at the edge, but always validate with conditional requests.",
+    "image": "/visuals/2026-12-22-http-caching.png",
+    "date": "2026-12-22",
+    "layout": "dos-donts",
+    "look": "terminal",
+    "postStyle": "question-answer",
+    "post": {
+      "text": "Do we need an external caching layer for this API.\n\nUsually not.\n\nMost latency issues come from missing simple HTTP headers rather than database load.\n\nUse Cache Control correctly before adding Redis to the stack.\n\nETags and conditional requests let clients skip downloading data that has not changed.\n\nSave expensive DB queries for when the state is actually stale.",
+      "hashtags": [
+        "#WebPerformance",
+        "#Backend"
+      ]
+    }
+  },
+  {
     "id": 12,
     "theme": "data-integrity",
     "pillar": "experience",
